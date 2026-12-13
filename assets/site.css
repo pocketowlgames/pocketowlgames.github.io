@@ -1,0 +1,214 @@
+/* Pocket Owl: shared styles for every page. */
+
+:root {
+  color-scheme: light dark;
+  --bg: #fbf6ee;
+  --surface: #fffdf8;
+  --border: #e6d9c4;
+  --text: #2b2118;
+  --muted: #6b5a48;
+  --accent: #8a4b1f;
+  --accent-hover: #6e3a15;
+  --focus: #c26a2a;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --measure: 40rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d1712;
+    --surface: #2a211a;
+    --border: #45372b;
+    --text: #f1e8da;
+    --muted: #bba88f;
+    --accent: #eeb27a;
+    --accent-hover: #f6c99e;
+    --focus: #eeb27a;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font: 1.05rem/1.6 var(--font);
+  color: var(--text);
+  background: var(--bg);
+  overflow-wrap: break-word;
+}
+
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin: 0 0 0.25rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin: 1.5rem 0 0.25rem;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header with the studio name, on the inner pages */
+
+.site-header {
+  margin-bottom: 1.5rem;
+}
+
+.site-header a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-header a:hover {
+  color: var(--accent);
+}
+
+.site-header img {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Home page hero */
+
+.hero {
+  text-align: center;
+  padding: 1.5rem 0 0.5rem;
+}
+
+.hero .owl {
+  width: 8rem;
+  height: 8rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-top: 0.5rem;
+}
+
+.tagline {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+/* Game cards: one per game */
+
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin: 0.5rem 0;
+}
+
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Page subtitle lines such as the effective date */
+
+.meta {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+/* Not-found page */
+
+.not-found {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.not-found .owl {
+  width: 7rem;
+  height: 7rem;
+}
+
+/* Footer */
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.site-footer.centered {
+  text-align: center;
+}
