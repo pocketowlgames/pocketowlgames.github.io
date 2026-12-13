@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="owl-title">
+  <title id="owl-title">Pocket Owl, a small round brown owl with big eyes</title>
+  <!-- ear tufts -->
+  <path d="M30 34 L24 12 L46 26 Z" fill="#7a4f30"/>
+  <path d="M90 34 L96 12 L74 26 Z" fill="#7a4f30"/>
+  <!-- body -->
+  <circle cx="60" cy="64" r="44" fill="#9a6a43"/>
+  <!-- belly -->
+  <ellipse cx="60" cy="80" rx="26" ry="24" fill="#f4e6cc"/>
+  <!-- eyes -->
+  <circle cx="44" cy="54" r="15" fill="#fffaf1"/>
+  <circle cx="76" cy="54" r="15" fill="#fffaf1"/>
+  <circle cx="46" cy="56" r="7.5" fill="#2b2118"/>
+  <circle cx="74" cy="56" r="7.5" fill="#2b2118"/>
+  <circle cx="48.5" cy="53" r="2.5" fill="#fffaf1"/>
+  <circle cx="76.5" cy="53" r="2.5" fill="#fffaf1"/>
+  <!-- beak -->
+  <path d="M55 66 L65 66 L60 75 Z" fill="#e39b3f"/>
+  <!-- feet -->
+  <path d="M46 111 q4 -6 8 0 M66 111 q4 -6 8 0" fill="none" stroke="#e39b3f" stroke-width="4" stroke-linecap="round"/>
+</svg>
